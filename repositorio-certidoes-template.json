@@ -1,0 +1,69 @@
+{
+  "versao": "1.0",
+  "atualizadoEm": "2025-05-08",
+  "descricao": "Repositório de URLs de certidões municipais e estaduais para uso com CertFácil",
+  "contribuidores": ["Seu Órgão / Prefeitura"],
+
+  "estados": {
+    "AC": "https://www.sefaz.ac.gov.br/",
+    "AL": "https://www.sefaz.al.gov.br/",
+    "AM": "https://www.sefaz.am.gov.br/Areas/Geral/Certidao/CertidaoCnd.aspx",
+    "AP": "https://www.sefaz.ap.gov.br/",
+    "BA": "https://www.sefaz.ba.gov.br/contribuinte/certidao/ccnd.htm",
+    "CE": "https://cnd.sefaz.ce.gov.br/",
+    "DF": "https://www.fazenda.df.gov.br/area.cfm?id_area=1080",
+    "ES": "https://internet.sefaz.es.gov.br/agenciavirtual/certidao_debito/",
+    "GO": "https://www.sefaz.go.gov.br/CND/CND.aspx",
+    "MA": "https://www.sefaz.ma.gov.br/",
+    "MG": "https://www.fazenda.mg.gov.br/empresas/certidoes/",
+    "MS": "https://www.sefaz.ms.gov.br/",
+    "MT": "https://www.sefaz.mt.gov.br/",
+    "PA": "https://app.sefa.pa.gov.br/sefa/cnd/",
+    "PB": "https://www.sefaz.pb.gov.br/",
+    "PE": "https://efazenda.sefaz.pe.gov.br/efazenda/Certidao",
+    "PI": "https://www.sefaz.pi.gov.br/",
+    "PR": "https://cnd.fazenda.pr.gov.br/",
+    "RJ": "https://www4.fazenda.rj.gov.br/consultaDividaAtiva/",
+    "RN": "https://www.set.rn.gov.br/",
+    "RO": "https://www.sefin.ro.gov.br/",
+    "RR": "https://www.sefaz.rr.gov.br/",
+    "RS": "https://www.sefaz.rs.gov.br/",
+    "SC": "https://www.sef.sc.gov.br/",
+    "SE": "https://www.sefaz.se.gov.br/",
+    "SP": "https://www.fazenda.sp.gov.br/certidao/",
+    "TO": "https://www.sefaz.to.gov.br/"
+  },
+
+  "municipios": [
+    {
+      "nome": "São Paulo",
+      "uf": "SP",
+      "url": "https://tributario.prefeitura.sp.gov.br/payer/certidoes.aspx",
+      "obs": "Portal Tributário SP"
+    },
+    {
+      "nome": "Campinas",
+      "uf": "SP",
+      "url": "https://elotech.campinas.sp.gov.br/portaltransparencia/certidaoNegativaDebito",
+      "obs": ""
+    },
+    {
+      "nome": "Santos",
+      "uf": "SP",
+      "url": "https://www.santos.sp.gov.br/certidao",
+      "obs": "Exemplo — confirme a URL atual"
+    },
+    {
+      "nome": "Rio de Janeiro",
+      "uf": "RJ",
+      "url": "https://sistemas.rio.rj.gov.br/smf-certidoes/",
+      "obs": ""
+    },
+    {
+      "nome": "Belo Horizonte",
+      "uf": "MG",
+      "url": "https://bhiss.pbh.gov.br/certidao/",
+      "obs": ""
+    }
+  ]
+}
